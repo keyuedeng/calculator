@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-200 flex items-center justify-center h-screen">
+    <div id="keys" class="bg-gray-800 p-6 rounded-2xl shadow-lg w-80">
+        <div class="flex gap-3">
+            <button class="bg-gray-600 text-white p-3 rounded-lg mb-3" data-action="clear">AC</button>
+            <div id="display" class="bg-gray-900 text-white text-right p-3 rounded-lg mb-3 text-2xl flex-1 overflow-x-auto">0</div>
+        </div>
+            <div class="grid grid-cols-4 gap-3">
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="7">7</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="8">8</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="9">9</button>
+                <button class="bg-blue-500 text-white p-3 rounded-lg" data-op="÷">÷</button>
+
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="4">4</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="5">5</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="6">6</button>
+                <button class="bg-blue-500 text-white p-3 rounded-lg" data-op="×">×</button> 
+
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="1">1</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="2">2</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="3">3</button>
+                <button class="bg-blue-500 text-white p-3 rounded-lg" data-op="-">-</button>
+
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit="0">0</button>
+                <button class="bg-gray-600 text-white p-3 rounded-lg" data-digit=".">.</button>
+                <button class="bg-green-600 text-white p-3 rounded-lg" data-action="equals">=</button>
+                <button class="bg-blue-500 text-white p-3 rounded-lg" data-op="+">+</button>
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
